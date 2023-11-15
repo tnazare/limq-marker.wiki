@@ -1,6 +1,6 @@
 Welcome to the limq-marker wiki!
 
-## Next step
+## Next steps
 - Frontend should be as dumb as possible (Backend is FF)
 - Missing a basic search for each entity
 - Data creation in that order : Person -> Season -> Team -> Match -> Improvisation
